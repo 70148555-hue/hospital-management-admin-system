@@ -12,20 +12,16 @@ This project was developed for:
 
 # 🌐 Live Project
 
-👉 Add your deployed Firebase/Vercel URL here:
-
 ```bash
-https://your-project-link.web.app
+https://hospital-management-syst-e544b.web.app
 ```
 
 ---
 
 # 💻 GitHub Repository
 
-👉 Add your GitHub repository URL here:
-
 ```bash
-https://github.com/your-username/hospital-management-system
+https://github.com/70148555-hue/hospital-management-admin-system.git
 ```
 
 ---
@@ -324,7 +320,7 @@ firebase deploy
 
 ## Signup Page
 
-_Add screenshot here_
+
 
 ![Signup Screenshot](./src/assets/screenshots/signup.PNG)
 
@@ -332,7 +328,7 @@ _Add screenshot here_
 
 ## Forgot Password Page
 
-_Add screenshot here_
+
 
 ![Forgot Password](./src/assets/screenshots/forgetpassword.PNG)
 
@@ -342,7 +338,7 @@ _Add screenshot here_
 
 ## User Dashboard
 
-_Add screenshot here_
+
 
 ![Dashboard](./src/assets/screenshots/userdashboard.PNG)
 
@@ -352,7 +348,7 @@ _Add screenshot here_
 
 ## Add Patient
 
-_Add screenshot here_
+
 
 ![Add Patient](./src/assets/screenshots/addpatient.PNG)
 
@@ -360,7 +356,7 @@ _Add screenshot here_
 
 ## Patients List
 
-_Add screenshot here_
+
 
 ![Patients](./src/assets/screenshots/patientlist.PNG)
 
@@ -368,7 +364,7 @@ _Add screenshot here_
 
 ## Patient Details
 
-_Add screenshot here_
+
 
 ![Patient Details](./src/assets/screenshots/patientdetails.PNG)
 
@@ -378,7 +374,7 @@ _Add screenshot here_
 
 ## Chat Users
 
-_Add screenshot here_
+
 
 ![Chat Users](./src/assets/screenshots/chatuser.PNG)
 
@@ -386,7 +382,7 @@ _Add screenshot here_
 
 ## Chat Room
 
-_Add screenshot here_
+
 
 ![Chat Room](./src/assets/screenshots/chatroom.PNG)
 
